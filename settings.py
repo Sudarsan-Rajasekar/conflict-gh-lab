@@ -1,0 +1,3 @@
+APP_NAME = "Shop"
+TIMEOUT = 30
+RETRIES = 3
