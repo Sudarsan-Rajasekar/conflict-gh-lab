@@ -1,3 +1,3 @@
 APP_NAME = "Shop"
-TIMEOUT = 60 # slow networks
+TIMEOUT = 10  # fail fast
 RETRIES = 3
